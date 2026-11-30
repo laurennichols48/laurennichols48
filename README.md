@@ -9,7 +9,6 @@ My projects span empirical economics, model training and evaluation, and convers
 
 My teammates and I studied demographic alignment, calibration, stereotype flattening, and behavioral validity in synthetic LLM populations. I worked on **model training and evaluation**. I have shared our research report and notebooks.
 
-**Team:** Pierre Bouquet, Lauren Nichols, and Geshi Yeung.  
 **Methods:** supervised fine-tuning, demographic reconstruction, calibration analysis, behavioral evaluation.
 
 ### [Taiwan and the Philippines: growth accounting](https://github.com/laurennichols48/taiwan-philippines-growth)
